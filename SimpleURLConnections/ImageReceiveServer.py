@@ -56,6 +56,8 @@ import BaseHTTPServer
 import string
 import email.feedparser
 
+import utils.transport
+import utils.session
 global gImageDirPath
 
 class HTTPError (Exception):
